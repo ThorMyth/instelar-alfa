@@ -94,6 +94,8 @@ Faça o que fizer sentido para os seus vídeos. Se puder, use um vídeo diferent
 
 **Anotar:** clique em **📝** na barra superior (ou `Ctrl+Shift+A`) e escreva o que aconteceu e o que você esperava. O app guarda a nota com uma captura da janela.
 
+**Um travamento ou algo que não responde:** clique em **Gravar o problema** (no 📝, na tela inicial, em ⚙ › Sobre ou no menu Ajuda), faça de novo o que deu errado e clique em **Parar** no selo vermelho embaixo. O app grava a janela dele (sem som) e o tempo de cada coisa por até 2 minutos, e cria um `.zip`. Mande esse arquivo junto: é o que mais ajuda a achar a causa.
+
 **Mandar:** clique em **Gerar relatório** (no 📝, na tela inicial ou nas configurações em ⚙). Ele cria um arquivo `.zip` e abre a pasta. Mande esse arquivo para quem te convidou. O app não envia nada sozinho.
 
 **O que vai no relatório:**
